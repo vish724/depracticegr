@@ -1,0 +1,15 @@
+{
+	"name": "ADFPracticeGR",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "878a2f4a-4a3e-4b3b-9a7c-c75bd8ad480d",
+		"tenantId": "cdb56c62-9dea-4385-8339-69e9dc6c21ef"
+	}
+}
